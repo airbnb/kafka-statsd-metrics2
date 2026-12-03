@@ -1,4 +1,3 @@
-[![Build Status](https://travis-ci.org/airbnb/kafka-statsd-metrics2.png?branch=master)](https://travis-ci.org/airbnb/kafka-statsd-metrics2)
 
 # kafka-statsd-metrics2
 
